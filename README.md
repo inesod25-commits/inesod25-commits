@@ -10,11 +10,12 @@
 
 ### 🚀 About Me
 
-🔭 &nbsp;I'm currently working on **web developement &amp; cybersecurity projects**  
-🌱 &nbsp;I'm currently learning **cybersecurity &amp; artificial inteligence**  
-🤔 &nbsp;I'm looking for help with **cybersecurity &amp; artificial intelligence**  
+🎓 &nbsp;3rd-year **Computer Science student** in **Information Systems and Software Engineering** (Ingénierie des Systèmes d'Information et du Logiciel) at USTO-MB, Oran  
+🔭 &nbsp;I'm currently working on **web development &amp; cybersecurity projects**  
+🌱 &nbsp;I'm currently learning **cybersecurity (Cisco Cybersecurity Essentials) &amp; artificial intelligence**  
+🤔 &nbsp;I'm looking to collaborate on **cybersecurity &amp; artificial intelligence**  
 💬 &nbsp;Ask me about **Python • C/C++ • SQL &amp; Databases • HTML/CSS/PHP • TCP/IP &amp; Networking • OOP (Java/C++)**  
-⚡ &nbsp;Fun fact: **i love learning new technologies and building projects**
+⚡ &nbsp;Fun fact: **I love learning new technologies and building projects**
 
 ### 🛠️ Tech Stack
 
