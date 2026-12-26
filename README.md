@@ -39,6 +39,14 @@
   <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
 </p>
 
+### 📂 Projects
+
+- **[LinkShield](https://github.com/inesod25-commits/linkshield)**: web app that checks whether a link is safe, using the VirusTotal API (Python, Flask, SQLite)
+- **[Log Analyzer](https://github.com/inesod25-commits/log-analyzer-cli)**: command-line tool that analyses server logs and flags suspicious IP addresses (Node.js)
+- **[Spam Detector](https://github.com/inesod25-commits/spam-detector)**: SMS spam classifier, 99.1% accuracy on the test set (Python, scikit-learn)
+- **[E-Banking](https://github.com/inesod25-commits/E-Banking)**: client/server banking app, group project (Java RMI, Swing, MySQL)
+- **[ELECTRE I](https://github.com/inesod25-commits/Electre-I)**: multi-criteria decision support app, pair project (Java Swing)
+
 ### 🔗 Connect With Me
 
 <p align="left">
