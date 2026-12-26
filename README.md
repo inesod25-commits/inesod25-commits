@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/inesod25-commits">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=570&text=Hello!%20I'm%20ines" alt="Hello! I&#39;m ines" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Ines" alt="Hello! I&#39;m Ines" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=505&height=44&lines=Computer%20Science%20Student;Learning%2C%20building%20%26%20exploriong" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=600&height=44&lines=Computer%20Science%20Student;Information%20Systems%20%26%20Software%20Engineering;Learning%2C%20building%20%26%20exploring" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
