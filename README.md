@@ -51,6 +51,7 @@
 
 <p align="left">
   <a href="mailto:inesod25@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ines-od-0a8911431"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 ### 📊 GitHub Stats
