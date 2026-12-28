@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/inesod25-commits">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Ines" alt="Hello! I&#39;m Ines" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=570&text=Ines%20Oudinat" alt="Ines Oudinat" />
   </a>
 </p>
 
