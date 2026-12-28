@@ -15,7 +15,6 @@
 - I'm currently learning **cybersecurity (Cisco Cybersecurity Essentials) &amp; artificial intelligence**
 - I'm looking to collaborate on **cybersecurity &amp; artificial intelligence**
 - Ask me about **Python • C/C++ • SQL &amp; Databases • HTML/CSS/PHP • TCP/IP &amp; Networking • OOP (Java/C++)**
-- Fun fact: **I love learning new technologies and building projects**
 
 ### 🛠️ Tech Stack
 
