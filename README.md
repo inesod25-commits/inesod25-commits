@@ -42,7 +42,7 @@
 
 - **[SSH Honeypot](https://github.com/inesod25-commits/ssh-honeypot)**: low-interaction SSH honeypot that logs login attempts and refuses everyone (Python, asyncssh)
 - **[LinkShield](https://github.com/inesod25-commits/linkshield)**: web app that checks whether a link is safe, using the VirusTotal API, with user accounts and private history (Python, Flask, SQLite)
-- **[Spam Detector](https://github.com/inesod25-commits/spam-detector)**: SMS spam classifier, 99.1% accuracy and 0.965 F1 score on the test set (Python, scikit-learn)
+- **[Phishing Detector](https://github.com/inesod25-commits/phishing-detector)**: estimates whether a link is phishing from its URL alone, trained on two sources to reduce dataset bias (Python, scikit-learn, Flask)
 - **[E-Banking](https://github.com/inesod25-commits/E-Banking)**: client/server banking app with encrypted communications (Java RMI, Swing, MySQL)
 - **[ELECTRE I](https://github.com/inesod25-commits/Electre-I)**: multi-criteria decision support app, pair project (Java Swing)
 - **[Log Analyzer](https://github.com/inesod25-commits/log-analyzer-cli)**: command-line tool that analyses server logs and flags suspicious IP addresses (Node.js)
